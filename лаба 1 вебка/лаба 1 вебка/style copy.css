@@ -1,0 +1,261 @@
+*{
+    margin: 0;
+    padding: 0;  /*обнуляем края*/
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    line-height: 150%; 
+    scroll-behavior: smooth;
+}
+.basic_text{
+    font-size: 18px;
+    opacity: 60%;
+}
+
+a{
+    text-decoration: none;
+}
+
+.container{
+    max-width: 1140px;
+    margin: 0 auto;
+}
+.red_button{
+    padding: 14px 34px 13px 34px;
+    background-color: #C9453B;
+    border: none;
+    border-radius: 5px;
+    color: #FFFFFF;
+    font-size: 16px;
+}
+
+/* header */
+header{ 
+    background: url(assets/Rectangle\ 31.jpg);
+    background-repeat: no-repeat;
+    color: #FFFFFF;
+    background-size: cover;
+}
+
+.Logo{
+    font-family: "Ribeye", serif;
+    font-size: 24px;
+    letter-spacing: 6%;
+}
+
+header a{
+    color:#FFFFFF;
+    font-weight: 500;
+    margin-left: 50px;
+    font-size: 18px;
+}
+
+
+.flex{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header div{
+    padding: 35px 0 200px 0;
+}
+/* header */
+
+/* main */
+/*home*/
+.home{
+    color: #FFFFFF;
+    padding-bottom: 244px;
+}
+h1{
+    font-family: "Gelasio", serif;
+    font-weight: bold;
+    font-size: 65px;
+    line-height: 120%;
+    width: 804px;
+    margin-bottom: 30px;
+}
+.home-text{
+    width: 458px;
+    margin-bottom: 40px;   
+}
+.home .red_button{
+    padding: 18px 46px 17px 47px;
+}
+/*home*/
+/* main */
+/*location*/
+h2{
+    font-family: "Gelasio", serif;
+    font-size: 43px;
+    font-weight: 500;
+    margin: 140px auto 20px auto;
+    text-align: center;
+}
+.location .basic_text{
+    text-align: center;
+}
+.location-text{
+    max-width: 735px;
+    margin: 0 auto 50px auto;
+}
+.location-distription{
+    max-width: 334px;
+    margin: 0 auto 33px auto;
+
+}
+h3{
+    font-family: "Gelasio", serif;
+    font-size: 24px;
+    font-weight: 500;
+
+}
+.location h3{
+    text-align: center;
+    margin: 35px auto 10px auto;
+}
+.location-cart{
+    border: 1px solid rgb(0,0,0,0.1);
+    border-radius: 10px;
+}
+/*about*/
+.about-text{
+    max-width: 656px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.about-cards{
+    margin-top: 60px;
+    margin-bottom: 52px;
+    align-items: flex-start;
+}
+
+.about-cards-city-text{
+    font-size: 20px;
+    opacity: 60%;
+
+}
+.about-cards-city{
+    margin-right: 50px;
+}
+.about-cards-date{
+    opacity: 60%;
+    margin: 8px 0;
+}
+
+.about-cards-price{
+    font-size: 18px;
+    font-weight: 500;
+    opacity: 100%;
+}
+.about-cards-star{
+    font-size: 18px;
+}
+.about-cards-star::before{
+    content: url(assets/Star\ 2.svg);
+    padding-right: 10px;
+}
+.about-cards-city::before{
+    content: url(assets/Vector.svg);
+    padding-right: 10px;
+}
+.about-cards-flex{
+    display: flex;
+    align-items: center;
+}
+.about-card-blur{
+    opacity: 50%;
+}
+.slider-cards{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.scroll-bar{
+    margin: 0 50px;
+}
+/*/about*/
+/*blog*/
+.blog-text{
+    max-width: 581px;
+    text-align: center;
+    margin: 0 auto 50px auto;
+}
+.blog-titile {
+    font-size:20px
+}
+.blog-title-main{
+    margin: 35px 0 10px 0;
+}
+.blog-author{
+    font-size: 20px;
+}
+.blog-author-main{
+    font-weight: 500px;
+    margin-top: 10px;
+}
+.blog-main{
+    max-width: 554px;
+}
+.basic_text-main{
+    max-width: 470px;
+}
+.blog-text-small{
+    max-width: 247px;
+}
+.blog-image{
+    margin-right: 30px;
+}
+.blog-div-centre{
+    margin: 30px 0;
+}
+.blog{
+    margin-bottom: 142px;
+}
+/*/blog*/
+/*footer*/
+.contact{
+    background-color: rgba(38, 148, 153, 0.04);
+}
+.contacts{
+    margin: 40px 0 10px 0;
+}
+.social-links{
+    margin-top: 20px;
+}
+.social-links a{
+    margin-right: 27px;
+}
+.footer-flex{
+    display: flex;
+    justify-content: space-between;
+    padding: 70px 0 78px 0;
+}
+.footer-links a{
+    color: black;
+    font-weight: 500;
+    display: block;
+    margin-bottom: 20px;
+}
+.footer-subscribe{
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 42px;
+    text-transform: uppercase;
+}
+.footer-input{
+    padding: 10px 0 10px 20px;
+    border-radius: 5px;
+    border-color: rgba(0, 0, 0, 0.15);
+    background-color: rgba(38, 148, 153, 0);
+    width: 195px;
+    margin-right: 35px;
+}
+input::placeholder{
+    color: black;
+}
+.contact .red_button{
+    padding: 10px 32px;
+}
